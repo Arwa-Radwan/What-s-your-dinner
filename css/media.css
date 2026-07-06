@@ -1,0 +1,171 @@
+@media (max-width: 768px){
+    .navbar .nav-item{
+        width:100%;
+    }
+    
+    .navbar .nav-link{
+        width:100%;
+    }
+    #Client-Stories .carousel-item{
+        max-height:650px;
+    }
+
+    .carousel-indicators{
+        bottom: -20px;
+    }
+    #Client-Stories h2{
+        font-size:2rem;
+    }
+
+    #Client-Stories .carousel .card-inner p{
+        font-size:1rem;
+        line-height:1.6;
+    }
+
+    #Client-Stories .carousel .card-inner{
+        min-height:auto;
+        padding-bottom:20px;
+    }
+    #help-center .accordion-item{
+        width:78%;}
+#contact-us .input-card .fName,
+#contact-us .input-card .lName,
+#contact-us .input-card select,
+#contact-us .input-card textarea{
+    width:90%  !important;
+    margin-left: 10px !important;
+}
+@media (max-width:768px){
+    .my-drop .dropdown-menu{
+        position: static !important;
+        width: 100% !important;
+        min-width: 100% !important;
+        left: auto !important;
+        transform: none !important;
+        min-height: auto !important;
+        margin-top: 0 !important;
+    }
+}
+}
+@media (min-width: 768px){
+    #contact-us .circle-border,
+    #contact-us .circle-border2,
+    #contact-us .circle,
+    #contact-us .circle2{
+        display: block;
+    }
+    #carouselExampleIndicators .carousel-control-next,
+    #carouselExampleIndicators .carousel-control-prev{
+        display: block;
+    }
+}
+@media (max-width: 991px){
+    .my-drop .dropdown-menu{
+        position: static;
+        width:100%;
+    }
+}
+@media screen and (max-width:767px){
+    header h1{
+        text-align: center;
+    }
+    header .hero-box{
+        width:95%;
+        height:auto;
+        padding:20px 0;
+    }
+    .footer-hero{
+        flex-direction: column;
+        gap:20px !important;
+    }
+    header .hero-box .d-flex,
+    header .hero-box .inpt2{
+        flex-direction: column;
+    }
+    
+    header .hero-box input,
+    header .hero-box select,
+    header .hero-box .inpt2 input,
+    header .hero-box .inpt2 select{
+        width:90%;
+        margin:10px auto;
+        display:block;
+    }
+    
+    header .hero-box label,
+    header .hero-box .select label,
+    header .hero-box .inpt2 .select label,
+    header .hero-box .inpt2 .select1 label,
+    header .hero-box .min-sq label,
+    header .hero-box .max-sq label{
+        transform:none;
+        margin-left:20px;
+        padding-top:10px;
+    }
+    
+    header .hero-box i{
+        left:35px;
+        top:55px;
+    }
+    
+    header .hero-box .select,
+    header .hero-box .select1,
+    header .hero-box .min-sq,
+    header .hero-box .max-sq{
+        margin:0 !important;
+    }
+    
+    header .hero-box .btn-hero{
+        width:90%;
+    }
+    
+    }
+    
+    @media screen and (min-width:768px) and (max-width:991px){
+    
+    header .hero-box{
+        width:95%;
+        height:auto;
+        padding:20px;
+    }
+    
+    header .hero-box .d-flex,
+    header .hero-box .inpt2{
+        flex-wrap: wrap;
+        gap:15px;
+    }
+    
+    header .hero-box input,
+    header .hero-box select,
+    header .hero-box .inpt2 input,
+    header .hero-box .inpt2 select{
+        width:300px;
+    }
+    
+    header .hero-box label,
+    header .hero-box .select label,
+    header .hero-box .inpt2 .select label,
+    header .hero-box .inpt2 .select1 label,
+    header .hero-box .min-sq label,
+    header .hero-box .max-sq label{
+        transform:none;
+        margin-left:20px;
+    }
+    
+    header .hero-box i{
+        left:20px;
+        top:55px;
+    }
+    
+    header .hero-box .btn-hero{
+        width:95%;
+    }
+    .footer-hero{
+        flex-wrap: wrap;
+        gap:30px !important;
+    }
+    
+    .footer-hero div{
+        width:45%;
+    }
+    }

@@ -1,0 +1,394 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+::selection{
+    background-color:#3367D1 ;
+    color: white;
+}
+:root{
+
+}
+body{
+    background-color: #FFFBEA;
+}
+.navbar{
+    border-bottom:1px solid #ECE8D9 ;
+}
+.navbar .my-nav .nav-icon{
+width:50px;
+height:50px;
+border-radius:50%;
+color: white;
+background-color:#FF5212 ;
+font-size:1.25rem ;
+}
+.navbar .my-nav h1{
+    font-size:1.5rem  ;
+    font-weight:700;
+    line-height:2rem;
+    color:oklch(0.21 0.034 264.665);
+    margin: 0;
+}
+.navbar .my-nav p{
+    font-size:0.875rem;
+    font-weight:400;
+    line-height:1.25rem;
+    color:oklch(0.551 0.027 264.364) !important;
+    margin-top: 0;
+}
+.navbar .nav-img img{
+    width:40px;
+    height:40px;
+    border-radius: 50%;
+}
+.navbar .nav-img{
+    /* padding: 2px; */
+    border: 1px solid #FF5212;
+    border-radius: 50%;
+}
+.navbar .nav-img:hover{
+    cursor: pointer;
+}
+.navbar .icon i:hover{
+    color: #FF5212;
+    cursor: pointer;
+}
+/*==========header======  */
+header{
+    margin:30px 0;
+}
+header .main-card{
+    height:90vh !important;
+    border-radius: 20px;
+    overflow: hidden;
+}
+header .row{
+    height:85vh;
+}
+header .col-md-5{
+    padding: 0;
+}
+header img{
+    width: 100%;
+    height:90vh;
+    display: block;
+    object-fit: cover;
+}
+header .col-md-5 .card-img{
+    width:90%;
+    background-color: white;
+    border-radius: 10px;
+    bottom:20px ;
+    left:50%;
+    transform:translateX(-50%);
+    
+}
+header .col-md-5 .reviews{
+    background-color: white;
+    border-radius:20px;
+    width:180px;
+    top:30px;
+    left: 2%;
+}
+header .col-md-5 .reviews .rating{
+    font-size:1rem ;
+    font-weight:600 ;
+    line-height:1.5rem ;
+    color:oklch(0.21 0.034 264.665) ;
+}
+header .col-md-5 .reviews .review{
+    font-size:.875rem ;
+    font-weight:400 ;
+    line-height:1.25rem ;
+    color:
+    oklch(0.551 0.027 264.364) ;
+}
+header .col-md-5 .reviews i{
+    color: #FDC700;
+}
+header .col-md-5 .iconn .fa-clock{
+color:#FF6900 ;
+font-size: 1.25rem;
+}
+header .col-md-5 .iconn .fa-fire-burner{
+    color:#FB2C36 ;
+    font-size: 1.25rem;
+}
+header .col-md-5 .iconn .fa-users{
+        color:#2B7FFF ;
+        font-size: 1.25rem;
+}
+header .col-md-5 .iconn p{
+    font-size:.875rem ;
+    font-weight:400 ;
+    line-height:1.25rem ;
+    color:
+    oklch(0.551 0.027 264.364) ;
+    margin-bottom: 0;
+}
+header .col-md-5 .iconn h2{
+    font-size:1rem ;
+    font-weight:700 ;
+    line-height:1.5rem ;
+    color:
+    oklch(0.21 0.034 264.665) ;
+    margin-top: 0;
+}
+header .col-md-7 .card-inner .easy{
+    width: auto;
+    height: auto;
+    padding: 10px;
+    background-color:#DBFCE7 ;
+    border-radius: 20px;
+    color: oklch(0.527 0.154 150.069);
+    font-size:0.75rem ;
+    font-weight:600 ;
+    line-height:1rem ;
+}
+header .col-md-7 .card-inner .cont{
+    width: auto;
+    height: auto;
+    padding: 10px;
+    background-color:#DBEAFE;
+    border-radius: 20px;
+    color: oklch(0.488 0.243 264.376);
+    font-size:0.75rem ;
+    font-weight:600 ;
+    line-height:1rem ;
+}
+header .col-md-7 .card-inner h2{
+    font-size:2.25rem ;
+    font-weight:700 ;
+    line-height:2.5rem ;
+    color: oklch(0.21 0.034 264.665);
+}
+header .col-md-7 .card-inner p{
+    font-size:1.125rem ;
+    font-weight:400 ;
+    line-height:1.75rem ;
+    color: oklch(0.446 0.03 256.802);
+}
+header .col-md-7 .card-inner .bookmark,
+header .col-md-7 .card-inner .nodes{
+    width:50px;
+    height:50px;
+    background-color:#FFEDD4 ;
+    color:oklch(0.646 0.222 41.116) ;
+    border-radius:10px;
+}
+header .col-md-7 .card-inner .bookmark:hover,
+header .col-md-7 .card-inner .nodes:hover{
+    cursor: pointer;
+    background-color: #FFD6A7;
+}
+header .col-md-7 hr{
+    width: 80%;
+    margin: auto;
+}
+header .col-md-7 .tab-inner,
+header .col-md-7 .card-instruc{
+    width:80%;
+    padding-bottom:10px;
+    border-radius: 20px;
+    margin: auto;
+    margin-bottom: 20px;
+    background-color: #FFFAEB;
+}
+header .col-md-7 .card-instruc{
+    background-color: white;
+    max-height:300px;
+    overflow-y: scroll;
+}
+header .col-md-7 .card-inner{
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 14px;
+}
+header .col-md-7{
+    height: 100%;
+}
+header .col-md-7 .card-inner::-webkit-scrollbar{
+    width:4px;
+}
+header .col-md-7 .card-inner::-webkit-scrollbar-track{
+    background:transparent;
+}
+header .col-md-7 .card-inner::-webkit-scrollbar-thumb{
+    background:#FAD7CF;
+    border-radius:100px;
+}
+header .col-md-7 .card-inner::-webkit-scrollbar-thumb:hover{
+    background:#F5B9A8;
+}
+header .col-md-7 .card-inner{
+    scrollbar-width:thin;
+    scrollbar-color:#FAD7CF transparent;
+}
+header .col-md-7 .card-instruc .tab-index{
+    width:50px;
+    height:50px;
+    border-radius:20px;
+    background-color:#FF6900 ;
+    color:white ;
+    font-size: 1.25rem;
+}
+header .col-md-7 .card-instruc p{
+    font-size:1rem ;
+    font-weight:400 ;
+    line-height:1.5rem ;
+}
+.card-instruc::-webkit-scrollbar{
+    width: 6px;
+}
+header .col-md-7 .card-inner::-webkit-scrollbar{
+    width: 2px;
+}
+.card-instruc::-webkit-scrollbar-track{
+    background: transparent;
+}
+.card-instruc::-webkit-scrollbar-thumb{
+    background: #FFD9CC;
+    border-radius: 999px;
+}
+.card-instruc{
+    scrollbar-width: thin;
+    scrollbar-color: #FFD9CC transparent;
+}
+header .col-md-7 .nav-link{
+    color:#3b3d42  ;
+}
+header .col-md-7 .nav-item:not(:first-child) .nav-link:hover{
+    color: 
+    oklch(0.373 0.034 259.733);
+}
+.nav-link.active::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    height:2px;
+    background-color: #ff6b00;
+    border-radius: 20px;
+}
+header .col-md-7 .nav-item .active{
+    color: #FF5212;
+    display: inline-block;
+    background-color: transparent;
+    position: relative;
+}
+header .col-md-7 .tab-index{
+    width:25px;
+    height:25px;
+    border-radius: 50%;
+    background-color:#FF6900 ;
+    color:white ;
+}
+header .col-md-7 .tab-inner p{
+    font-size:1rem ;
+    font-weight:400 ;
+    line-height:1.5rem ;
+    color: 
+    oklch(0.373 0.034 259.733);
+}
+header .col-md-7 .fire{
+    width:45px;
+    height:45px;
+    border-radius: 10px;
+    color:#F54900 ;
+    background-color:#FFEDD4;
+}
+header .col-md-7 .dumbbell{
+    width:45px;
+    height:45px;
+    border-radius: 10px;
+    color:#155DFC ;
+    background-color:#DBEAFE;
+}
+header .col-md-7 .cube{
+    width:45px;
+    height:45px;
+    border-radius: 10px;
+    color:#E60076 ;
+    background-color:#FCE7F3;
+}
+header .col-md-7 .leaf{
+    width:45px;
+    height:45px;
+    border-radius: 10px;
+    color:#00A63E ;
+    background-color:#DBFCE7;
+}
+header .col-md-7 .wheat{
+    width:45px;
+    height:45px;
+    border-radius: 10px;
+    color:#D08700 ;
+    background-color:#FEF9C2;
+}
+header .col-md-7 .fire-flame{
+    width:45px;
+    height:45px;
+    border-radius: 10px;
+    color:#E7000B ;
+    background-color:#FFE2E2;
+}
+header .col-md-7 .icon1{
+    width:320px; 
+    height:80px;
+    background-color: #F9FAFB;
+    border-radius: 15px;
+}
+header .col-md-7 .icon1 p{
+    font-size:1rem ;
+    font-weight:500 ;
+    line-height:1.5rem; 
+    color: oklch(0.373 0.034 259.733);
+}
+header .col-md-7 .icon1 h2{
+    font-size:1.25rem ;
+    font-weight:700 ;
+    line-height:1.75rem; 
+    color: 
+    oklch(0.21 0.034 264.665);
+}
+header .col-md-7 .tips{
+    width: 80%;
+    height:60px;
+    margin: auto;
+    background-color: #FFFBEB;
+    border-radius:10px;
+    border-left:3px solid #FFB900 ;
+}
+header .col-md-7 .tips .icon{
+    width:20px;
+    height:20px;
+    border-radius: 50%;
+    font-size:.875rem ;
+    color: white;
+    background-color: #E17100;
+}
+header .col-md-7 .tips .icon p{
+    font-size:1rem ;
+    color: 
+    oklch(0.373 0.034 259.733);
+    font-weight:400 ;
+    line-height:1.5rem ;
+}
+header .col-md-7 .my-btn{
+    width: 200px;
+    height:50px;
+    background-image:linear-gradient(to right,#FF6000,#FB3034) ;
+    color:white ;
+    border-radius:10px;
+    border:1px solid transparent;
+    overflow: hidden;
+    transition:transform 0.2s ;
+}
+header .col-md-7 .my-btn:hover{
+    transform:scale(1.1) ;
+    background-image:#FB3034 ;
+}
